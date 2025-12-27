@@ -1,0 +1,195 @@
+# ============================================
+# DISCORD LOG BOT - GITIGNORE
+# Metallic Purple Edition - Professional Structure
+# ============================================
+
+# ==================== SENSITIVE DATA ====================
+# NIEMALS committen!
+.env
+config.json
+
+# Data directory - alle Dateien außer .gitkeep
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Credentials
+credentials.json
+**/credentials.json
+credentials_base64.txt
+
+# ==================== PYTHON ====================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ==================== IDEs ====================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ==================== OS ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# ==================== LOGS ====================
+*.log
+logs/
+*.log.*
+
+# Application logs
+bot.log
+error.log
+debug.log
+
+# ==================== TEMPORARY ====================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.cache
+*.pid
+
+# Backups
+backup_*.csv
+backup_*.json
+*.backup
+
+# ==================== PROJECT SPECIFIC ====================
+# Local development
+.local/
+local_test/
+
+# Test data
+test_data/
+dummy_data/
+
+# Screenshots (optional)
+screenshots/
+
+# ==================== DOCKER ====================
+# Docker compose override
+docker-compose.override.yml
+
+# ==================== NODE/NPM (falls genutzt) ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ==================== DEPLOYMENT ====================
+# Keep deployment configs but ignore local overrides
+deployment/local/
+deployment/*.local.*
+
+# Railway
+.railway/
+
+# ==================== ALLOWED FILES ====================
+# Diese Dateien/Ordner SOLLEN committed werden:
+!deployment/Procfile
+!deployment/railway.json
+!deployment/Dockerfile
+!deployment/docker-compose.yml
+!config/.env.example
+!config/requirements.txt
+!config/runtime.txt
+
+# README files überall erlaubt
+!**/README.md
+
+# .gitkeep files für leere Ordner
+!**/.gitkeep
